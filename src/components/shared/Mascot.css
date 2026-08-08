@@ -1,0 +1,56 @@
+.mascot-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+}
+
+.mascot-avatar {
+  font-size: 2rem;
+  background: rgba(255, 193, 7, 0.15);
+  border: 1.5px solid rgba(255, 193, 7, 0.4);
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.mascot-bubble {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-md);
+  padding: 8px 14px;
+  backdrop-filter: blur(10px);
+  position: relative;
+  max-width: 500px;
+}
+
+.mascot-bubble::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-style: solid;
+  border-width: 6px 8px 6px 0;
+  border-color: transparent rgba(255, 255, 255, 0.2) transparent transparent;
+}
+
+.mascot-msg {
+  font-family: var(--font-body);
+  font-size: clamp(0.85rem, 1vw + 0.2rem, 0.98rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+  margin: 0;
+}
+
+.mascot-sm .mascot-avatar { width: 36px; height: 36px; font-size: 1.4rem; }
+.mascot-sm .mascot-bubble { padding: 6px 12px; }
+.mascot-sm .mascot-msg { font-size: clamp(0.78rem, 0.95vw, 0.88rem); line-height: 1.3; }
+
+.mascot-lg .mascot-avatar { width: 60px; height: 60px; font-size: 2.5rem; }

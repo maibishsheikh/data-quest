@@ -1,0 +1,39 @@
+.wonder-wrap {
+  flex: 1; display: flex; align-items: center; justify-content: center;
+  padding: 12px; position: relative; overflow: hidden; z-index: 1;
+}
+.wonder-particles { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.wonder-particle {
+  position: absolute;
+  opacity: 0.18;
+  animation: wonderFloat 6s ease-in-out infinite;
+  user-select: none;
+}
+.wonder-content { position: relative; z-index: 1; width: 100%; max-width: 560px; }
+.wonder-card {
+  padding: clamp(16px, 2.5vw, 32px);
+  display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;
+}
+.wonder-stadium-icon { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1; }
+.wonder-title { color: var(--gold); }
+.wonder-number-display {
+  background: rgba(255,193,7,0.1);
+  border: 2px solid rgba(255,193,7,0.3);
+  border-radius: var(--radius-lg);
+  padding: 8px 28px;
+  animation: pulseGlow 2.5s ease-in-out infinite;
+}
+.wonder-num { color: var(--gold); }
+.wonder-question-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  display: flex; flex-direction: column; gap: 6px;
+  width: 100%;
+}
+.wonder-q { color: var(--text-secondary); line-height: 1.5; }
+.wonder-em { color: var(--gold); font-weight: 900; }
+.wonder-highlight { color: #FF8A50; font-weight: 900; }
+.wonder-mascot-row { width: 100%; display: flex; justify-content: flex-start; padding: 0 4px; }
+.wonder-cta { font-size: clamp(1rem, 1.5vw + 0.3rem, 1.3rem); padding: 14px 36px; }

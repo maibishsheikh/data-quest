@@ -1,0 +1,78 @@
+/* ════════════════════════════════════════════
+   DataQuest: Data Handling Using Bar Graphs — Design Tokens
+   ════════════════════════════════════════════ */
+
+:root {
+  /* ── Core palette & Reference tokens ── */
+  --bg-dark:        #0a0a2e;
+  --bg-card:        rgba(30, 30, 100, 0.7);
+  --bg-card-solid:  #1a1a5e;
+  --color-bg:       #0a0a2e;
+  --color-surface:  rgba(30, 30, 100, 0.7);
+  --color-primary:  #ffc107;     /* gold — CTAs, active states */
+  --color-secondary:#7c5cbf;   /* purple — secondary elements */
+  --color-accent:   #4caf50;      /* green — correct answers */
+  --color-error:    #ef5350;       /* red — wrong answers */
+  --color-text:     #ffffff;
+  --color-text-muted: rgba(255, 255, 255, 0.4);
+
+  --text-primary:   #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --text-muted:     rgba(255, 255, 255, 0.4);
+
+  /* ── Color Swatches & Aliases ── */
+  --purple-deep:    #2d1b69;
+  --purple-mid:     #4a2c8a;
+  --purple-light:   #7c5cbf;
+  --purple:         #7c5cbf;
+  --blue-deep:      #1a237e;
+  --blue-mid:       #283593;
+  --blue-bright:    #3f51b5;
+  --gold:           #ffc107;
+  --gold-light:     #ffd54f;
+  --gold-dark:      #f9a825;
+  --green:          #4caf50;
+  --green-light:    #81c784;
+  --red:            #ef5350;
+  --red-light:      #ef9a9a;
+  --coral:          #ff7043;
+  --white:          #ffffff;
+
+  /* ── World accents (10 worlds) ── */
+  --world-1: #66bb6a;   /* Fruit Market Stall */
+  --world-2: #5c6bc0;   /* Sports Day Survey */
+  --world-3: #29b6f6;   /* Pet Show */
+  --world-4: #ff6f61;   /* Ice Cream Truck */
+  --world-5: #ffa726;   /* School Bus Depot */
+  --world-6: #ec407a;   /* Weather Station */
+  --world-7: #c0ca33;   /* Library Reading Challenge */
+  --world-8: #ab47bc;   /* Science Fair Data Booth */
+  --world-9: #283593;   /* Newsroom Data Desk */
+  --world-10: #00bcd4;  /* Data Handling HQ */
+
+  /* ── Typography ── */
+  --font-display: 'Fredoka', sans-serif;
+  --font-body:    'Nunito', sans-serif;
+
+  /* ── Radii ── */
+  --radius-sm:   8px;
+  --radius-md:   16px;
+  --radius-lg:   24px;
+  --radius-xl:   32px;
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+
+  /* ── Shadows & Glows ── */
+  --shadow-sm:        0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md:        0 6px 24px rgba(0, 0, 0, 0.35);
+  --shadow-card:      0 8px 32px rgba(0, 0, 0, 0.3);
+  --shadow-button:    0 4px 15px rgba(0, 0, 0, 0.3);
+  --shadow-glow:      0 0 30px rgba(124, 92, 191, 0.3);
+  --shadow-glow-gold: 0 0 24px rgba(255, 193, 7, 0.35);
+
+  /* ── Transitions ── */
+  --transition:        0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast:   0.18s ease;
+  --transition-base:   0.3s ease;
+  --transition-spring: 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
